@@ -1,5 +1,3 @@
-# UnityScriptingMeshGenerator
-
 ## プロジェクト情報
 - version: 2021.2.12f1
 - Rendering Pipeline: URP
